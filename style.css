@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5a1a2c;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 22px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+input,
+button {
+    padding: 10px;
+    width: 90%;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    background: #ff8fa3;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff6f91;
+}
+
+#error {
+    color: red;
+}
+
+.game {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 12px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card {
+    width: 70px;
+    height: 70px;
+    background: #fff;
+    border-radius: 14px;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card.flipped {
+    background: #ffc2d1;
+}
+
+.card.hidden {
+    visibility: hidden;
+}
+
+#message {
+    margin-top: 15px;
+    font-size: 18px;
+    min-height: 25px;
+}
+
+.lyrics p {
+    display: none;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+    font-style: italic;
+    margin: 8px 0;
+}
+
+#newYearText p {
+    display: none;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+    font-size: 16px;
+    margin: 10px 0;
+}
